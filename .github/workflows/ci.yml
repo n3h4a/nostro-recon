@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build and test (engine, parsers, CLI, browser build)
+        run: mvn -B verify
+
+      - name: Browser build behaves exactly like the Java engine
+        run: ./scripts/build-site.sh
+
+      - name: Reconcile the sample files (camt.053 and MT940 must agree)
+        run: |
+          java -jar cli/target/nostro-recon.jar --fail-on none samples/statement.camt053.xml samples/ledger.csv
+          java -jar cli/target/nostro-recon.jar --fail-on none --format json samples/statement.camt053.xml samples/ledger.csv > camt.json
+          java -jar cli/target/nostro-recon.jar --fail-on none --format json samples/statement.mt940.txt samples/ledger.csv > mt940.json
+          diff <(sed -n '/"controls"/,/"config"/p' camt.json) <(sed -n '/"controls"/,/"config"/p' mt940.json)
+
+      - name: Accuracy against planted answer keys (20 x 1,000 payments)
+        run: java -jar cli/target/nostro-recon.jar evaluate --runs 20 --cases 1000 --seed 500001
