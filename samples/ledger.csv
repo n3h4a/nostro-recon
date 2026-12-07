@@ -1,0 +1,309 @@
+id,value_date,currency,amount,side,reference,counterparty,narrative
+L000162,2026-11-24,EUR,1390000.00,DR,INV-2026-00303,Kowalski Logistics,Expected receipt from Kowalski Logistics
+L000036,2026-11-25,EUR,845.52,DR,PO450000177,Bucharest Grain SA,Expected receipt from Bucharest Grain SA
+L000098,2026-11-25,EUR,416.45,DR,PO450000240,Vienna Office Supply,Expected receipt from Vienna Office Supply
+L000251,2026-11-27,EUR,100.00,DR,INV-2026-00396,Krakow Software,Expected receipt from Krakow Software
+L000123,2026-11-26,EUR,435122.62,DR,INV-2026-00266,Bucharest Grain SA,Expected receipt from Bucharest Grain SA
+L000285,2026-11-25,EUR,17586.30,DR,E2E9O4PM4430,Muller und Sohn GmbH,Expected receipt from Muller und Sohn GmbH
+L000232,2026-11-23,EUR,1179.85,CR,PO450000374,Hansen Shipping A/S,Payment to Hansen Shipping A/S
+L000138,2026-11-24,EUR,74000.00,DR,E2E4KCIK5281,Iberia Foods SL,Expected receipt from Iberia Foods SL
+L000273,2026-11-26,EUR,200000.00,DR,INV-2026-00418,Krakow Software,Expected receipt from Krakow Software
+L000001,2026-11-25,EUR,193594.81,DR,PO450000142,Nordic Timber AB,Expected receipt from Nordic Timber AB
+L000127,2026-11-26,EUR,459340.02,DR,E2EB6TMEK270,Brussels Chocolate NV,Expected receipt from Brussels Chocolate NV
+L000015,2026-11-25,EUR,274761.79,DR,E2ECJUKHL156,Chennai Textiles Ltd,Expected receipt from Chennai Textiles Ltd
+L000078,2026-11-23,EUR,1381609.72,DR,E2EFCZD4F220,Costa Vinhos Lda,Expected receipt from Costa Vinhos Lda
+L000161,2026-11-27,EUR,1580.18,CR,E2E3LC4WT302,Prague Glassworks,Payment to Prague Glassworks
+L000274,2026-11-27,EUR,1989567.78,DR,INV-2026-00419,Costa Vinhos Lda,Expected receipt from Costa Vinhos Lda
+L000284,2026-11-25,EUR,57000.00,CR,PO450000429,Bianchi Moda Srl,Payment to Bianchi Moda Srl
+L000179,2026-11-27,EUR,8627.63,CR,PO450000322,Pune Auto Components,Payment to Pune Auto Components
+L000010,2026-11-23,EUR,12344.29,CR,E2EFMIXQT151,Chennai Textiles Ltd,Payment to Chennai Textiles Ltd
+L000152,2026-11-27,EUR,1384535.75,DR,E2E2O7GSU293,Bucharest Grain SA,Expected receipt from Bucharest Grain SA
+L000181,2026-11-25,EUR,341.07,DR,INV-2026-00326,Pune Auto Components,Expected receipt from Pune Auto Components
+L000270,2026-11-24,EUR,329.27,DR,PO450000415,Sofia Pharma AD,Expected receipt from Sofia Pharma AD
+L000047,2026-11-20,EUR,868.85,CR,PO450000188,Krakow Software,Payment to Krakow Software
+L000216,2026-11-24,EUR,428456.14,DR,INV-2026-00357,Rajasthan Handicrafts,Expected receipt from Rajasthan Handicrafts
+L000160,2026-11-27,EUR,300.00,DR,PO450000301,Lisbon Ceramics SA,Expected receipt from Lisbon Ceramics SA
+L000077,2026-11-24,EUR,2810.29,CR,PO450000219,Bratislava Auto as,Payment to Bratislava Auto as
+L000120,2026-11-24,EUR,141.86,CR,E2E4F4QKQ261,Vienna Office Supply,Payment to Vienna Office Supply
+L000173,2026-11-23,EUR,539.24,CR,PO450000315,Bratislava Auto as,Payment to Bratislava Auto as
+L000052,2026-11-27,EUR,23714.61,CR,PO450000193,Vilnius Metals UAB,Payment to Vilnius Metals UAB
+L000148,2026-11-26,EUR,48.51,DR,BLK289W3/4,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000086,2026-11-25,EUR,25772.71,CR,BLK228W8/2,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000233,2026-11-24,EUR,6900.00,DR,PO450000377,Brussels Chocolate NV,Expected receipt from Brussels Chocolate NV
+L000064,2026-11-27,EUR,188.00,DR,INV-2026-00205,Schneider Elektro AG,Expected receipt from Schneider Elektro AG
+L000097,2026-11-26,EUR,178.63,DR,PO450000239,Jaipur Gems Exports,Expected receipt from Jaipur Gems Exports
+L000023,2026-11-27,EUR,74831.73,DR,E2EFQUKOA163,Riga Wood SIA,Expected receipt from Riga Wood SIA
+L000292,2026-11-27,EUR,358.01,CR,PAY-2026-00437,Chennai Textiles Ltd,Payment to Chennai Textiles Ltd
+L000263,2026-11-25,EUR,135.54,DR,PO450000408,Alpine Textiles GmbH,Expected receipt from Alpine Textiles GmbH
+L000174,2026-11-24,EUR,65276.68,DR,PO450000316,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000002,2026-11-24,EUR,581817.19,DR,PO450000143,Budapest Print Kft,Expected receipt from Budapest Print Kft
+L000305,2026-11-23,EUR,147.04,DR,E2ECQPD3A452,Vienna Office Supply,Expected receipt from Vienna Office Supply
+L000276,2026-11-23,EUR,117034.08,DR,INV-2026-00421,Oceanic Freight Ltd,Expected receipt from Oceanic Freight Ltd
+L000020,2026-11-23,EUR,43477.87,DR,INV-2026-00160,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000022,2026-11-25,EUR,1950.75,CR,PO450000162,Helvetia Instruments AG,Payment to Helvetia Instruments AG
+L000180,2026-11-27,EUR,164774.40,CR,PO450000325,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000007,2026-11-23,EUR,851298.84,CR,PO450000148,Lindqvist Pharma AB,Payment to Lindqvist Pharma AB
+L000066,2026-11-24,EUR,1747800.85,CR,E2EEVQTZX208,Danube Agro Kft,Payment to Danube Agro Kft
+L000149,2026-11-26,EUR,1233739.93,DR,INV-2026-00290,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000194,2026-11-27,EUR,1824591.86,CR,E2E5IU6HB336,Vilnius Metals UAB,Payment to Vilnius Metals UAB
+L000031,2026-11-23,EUR,25201.51,CR,PAY-2026-00172,Atlas Engineering NV,Payment to Atlas Engineering NV
+L000197,2026-11-24,EUR,558585.36,DR,BLK338W3/3,Athens Olive Co,Expected receipt from Athens Olive Co
+L000041,2026-11-27,EUR,111147.99,CR,PAY-2026-00182,Krakow Software,Payment to Krakow Software
+L000169,2026-11-26,EUR,1521732.67,DR,INV-2026-00311,Prague Glassworks,Expected receipt from Prague Glassworks
+L000220,2026-11-24,EUR,203.04,DR,E2E9DLIWS361,Vilnius Metals UAB,Expected receipt from Vilnius Metals UAB
+L000111,2026-11-23,EUR,499.00,DR,E2E3M4OWZ252,Fjord Seafood AS,Expected receipt from Fjord Seafood AS
+L000201,2026-11-25,EUR,33156.78,CR,PAY-2026-00342,Budapest Print Kft,Payment to Budapest Print Kft
+L000177,2026-11-27,EUR,55968.30,CR,E2EEQ2N36320,Rajasthan Handicrafts,Payment to Rajasthan Handicrafts
+L000239,2026-11-26,EUR,273867.82,DR,PO450000382,Fjord Seafood AS,Expected receipt from Fjord Seafood AS
+L000183,2026-11-26,EUR,432457.42,CR,PO450000327,Krakow Software,Payment to Krakow Software
+L000079,2026-11-25,EUR,1862.07,CR,PO450000221,Acme Supplies SA,Payment to Acme Supplies SA
+L000266,2026-11-24,EUR,3753.90,CR,PAY-2026-00411,Pune Auto Components,Payment to Pune Auto Components
+L000122,2026-11-27,EUR,3465.20,CR,E2E2WYNG1263,Brussels Chocolate NV,Payment to Brussels Chocolate NV
+L000165,2026-11-24,EUR,110000.00,DR,INV-2026-00306,Brussels Chocolate NV,Expected receipt from Brussels Chocolate NV
+L000202,2026-11-26,EUR,372851.60,DR,PO450000343,Hansen Shipping A/S,Expected receipt from Hansen Shipping A/S
+L000299,2026-11-30,EUR,1107.88,DR,PO450000446,Prague Glassworks,Expected receipt from Prague Glassworks
+L000137,2026-11-26,EUR,129588.88,CR,E2EDMWDXH280,Alpine Textiles GmbH,Payment to Alpine Textiles GmbH
+L000187,2026-11-27,EUR,620829.74,DR,PO450000330,Chennai Textiles Ltd,Expected receipt from Chennai Textiles Ltd
+L000142,2026-11-25,EUR,1908.25,DR,E2EVMZ0P285,Bianchi Moda Srl,Expected receipt from Bianchi Moda Srl
+L000291,2026-11-27,EUR,1290.55,CR,PO450000436,Baltic Steel OU,Payment to Baltic Steel OU
+L000092,2026-11-27,EUR,171.69,DR,INV-2026-00232,Athens Olive Co,Expected receipt from Athens Olive Co
+L000141,2026-11-24,EUR,1546.24,DR,INV-2026-00284,Muller und Sohn GmbH,Expected receipt from Muller und Sohn GmbH
+L000246,2026-11-25,EUR,1186372.45,CR,PAY-2026-00391,Budapest Print Kft,Payment to Budapest Print Kft
+L000277,2026-11-26,EUR,100.00,CR,PO450000422,Krakow Software,Payment to Krakow Software
+L000231,2026-11-27,EUR,324625.83,CR,E2E8R4I05373,Bratislava Auto as,Payment to Bratislava Auto as
+L000184,2026-11-25,EUR,24226.62,DR,BLK329W2/1,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000136,2026-11-27,EUR,10419.22,DR,INV-2026-00279,Chennai Textiles Ltd,Expected receipt from Chennai Textiles Ltd
+L000082,2026-11-24,EUR,18975.02,DR,INV-2026-00224,Alpine Textiles GmbH,Expected receipt from Alpine Textiles GmbH
+L000272,2026-11-25,EUR,18288.81,CR,E2E1C46CH417,Nordic Timber AB,Payment to Nordic Timber AB
+L000089,2026-11-24,EUR,100.00,CR,E2E56G1BT229,Alpine Textiles GmbH,Payment to Alpine Textiles GmbH
+L000059,2026-11-26,EUR,1951.40,CR,E2EATRCJ200,Vienna Office Supply,Payment to Vienna Office Supply
+L000282,2026-11-27,EUR,8463.35,DR,PO450000427,Bianchi Moda Srl,Expected receipt from Bianchi Moda Srl
+L000074,2026-11-23,EUR,667808.73,CR,PAY-2026-00216,Krakow Software,Payment to Krakow Software
+L000258,2026-11-24,EUR,2100.00,CR,E2E8V7TDD403,Kowalski Logistics,Payment to Kowalski Logistics
+L000030,2026-11-27,EUR,870.33,DR,INV-2026-00171,Acme Supplies SA,Expected receipt from Acme Supplies SA
+L000038,2026-11-30,EUR,43648.02,DR,INV-2026-00179,Acme Supplies SA,Expected receipt from Acme Supplies SA
+L000264,2026-11-27,EUR,550604.85,CR,E2ED7N5LC409,Bucharest Grain SA,Payment to Bucharest Grain SA
+L000121,2026-11-24,EUR,37632.53,CR,PO450000262,Van der Berg BV,Payment to Van der Berg BV
+L000133,2026-11-23,EUR,11645.67,DR,PO450000276,Van der Berg BV,Expected receipt from Van der Berg BV
+L000214,2026-11-23,EUR,52733.27,DR,E2EA39OIN355,Hansen Shipping A/S,Expected receipt from Hansen Shipping A/S
+L000026,2026-11-25,EUR,75000.00,DR,PO450000167,Fjord Seafood AS,Expected receipt from Fjord Seafood AS
+L000172,2026-11-23,EUR,1060000.00,CR,PAY-2026-00314,Alpine Textiles GmbH,Payment to Alpine Textiles GmbH
+L000206,2026-11-25,EUR,19000.00,DR,E2EGFZ1ND347,Hansen Shipping A/S,Expected receipt from Hansen Shipping A/S
+L000252,2026-11-27,EUR,196.20,DR,E2EFTTN0M397,Schneider Elektro AG,Expected receipt from Schneider Elektro AG
+L000168,2026-11-24,EUR,540000.00,DR,E2EFWWN5Q309,Riga Wood SIA,Expected receipt from Riga Wood SIA
+L000094,2026-11-25,EUR,142.63,DR,PO450000236,Muller und Sohn GmbH,Expected receipt from Muller und Sohn GmbH
+L000157,2026-11-27,EUR,100.00,DR,E2E3Z2HDU298,Acme Supplies SA,Expected receipt from Acme Supplies SA
+L000060,2026-11-27,EUR,151.46,CR,BLK202W1/1,Hansen Shipping A/S,Payment to Hansen Shipping A/S
+L000212,2026-11-24,EUR,15000.00,DR,E2E1SBIXT353,Oceanic Freight Ltd,Expected receipt from Oceanic Freight Ltd
+L000109,2026-11-25,EUR,4700.00,CR,E2EFYXX0O250,Pune Auto Components,Payment to Pune Auto Components
+L000281,2026-11-27,EUR,131.02,CR,PO450000426,Chennai Textiles Ltd,Payment to Chennai Textiles Ltd
+L000217,2026-11-26,EUR,180845.14,DR,E2E6JWUN6358,Bucharest Grain SA,Expected receipt from Bucharest Grain SA
+L000140,2026-11-25,EUR,15050.22,DR,E2EBAK7TP283,Ljubljana Tools doo,Expected receipt from Ljubljana Tools doo
+L000218,2026-11-26,EUR,121.96,DR,PO450000359,Bianchi Moda Srl,Expected receipt from Bianchi Moda Srl
+L000188,2026-11-24,EUR,67641.29,CR,PAY-2026-00331,Bucharest Grain SA,Payment to Bucharest Grain SA
+L000128,2026-11-26,EUR,442517.88,CR,PO450000271,Fjord Seafood AS,Payment to Fjord Seafood AS
+L000158,2026-11-23,EUR,9781.32,DR,INV-2026-00299,Jaipur Gems Exports,Expected receipt from Jaipur Gems Exports
+L000196,2026-11-24,EUR,397187.10,DR,BLK338W3/2,Athens Olive Co,Expected receipt from Athens Olive Co
+L000107,2026-11-23,EUR,1621433.84,DR,E2EAS24TQ248,Brussels Chocolate NV,Expected receipt from Brussels Chocolate NV
+L000267,2026-11-23,EUR,14000.00,CR,PO450000412,Bratislava Auto as,Payment to Bratislava Auto as
+L000005,2026-11-25,EUR,16446.57,DR,PO450000146,Helvetia Instruments AG,Expected receipt from Helvetia Instruments AG
+L000004,2026-11-26,EUR,258558.79,CR,PO450000145,Danube Agro Kft,Payment to Danube Agro Kft
+L000011,2026-11-26,EUR,340.48,DR,PO450000152,Van der Berg BV,Expected receipt from Van der Berg BV
+L000192,2026-11-27,EUR,203640.87,CR,PO450000334,Vienna Office Supply,Payment to Vienna Office Supply
+L000304,2026-11-23,EUR,1000.00,CR,PO450000451,Tallinn Data OU,Payment to Tallinn Data OU
+L000040,2026-11-25,EUR,90000.00,DR,E2E8PE9SM181,Alpine Textiles GmbH,Expected receipt from Alpine Textiles GmbH
+L000125,2026-11-20,EUR,190.78,DR,PO450000268,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000067,2026-11-26,EUR,1219736.55,DR,INV-2026-00209,Brussels Chocolate NV,Expected receipt from Brussels Chocolate NV
+L000164,2026-11-23,EUR,1716895.60,DR,PO450000305,Acme Supplies SA,Expected receipt from Acme Supplies SA
+L000154,2026-11-25,EUR,100.00,CR,PO450000295,Celtic Dairy Ltd,Payment to Celtic Dairy Ltd
+L000301,2026-11-25,EUR,1677452.72,DR,INV-2026-00448,Alpine Textiles GmbH,Expected receipt from Alpine Textiles GmbH
+L000044,2026-11-26,EUR,6900.00,DR,PO450000185,Alpine Textiles GmbH,Expected receipt from Alpine Textiles GmbH
+L000200,2026-11-26,EUR,600.00,CR,PO450000341,Zagreb Marine dd,Payment to Zagreb Marine dd
+L000091,2026-11-23,EUR,575178.06,DR,E2ESM8HK231,Sofia Pharma AD,Expected receipt from Sofia Pharma AD
+L000080,2026-11-23,EUR,972.12,DR,PO450000222,Fjord Seafood AS,Expected receipt from Fjord Seafood AS
+L000132,2026-11-23,EUR,1345963.52,CR,PO450000275,Atlas Engineering NV,Payment to Atlas Engineering NV
+L000093,2026-11-27,EUR,162923.57,DR,INV-2026-00235,Oceanic Freight Ltd,Expected receipt from Oceanic Freight Ltd
+L000260,2026-11-26,EUR,70231.33,DR,E2E529HU4405,Lisbon Ceramics SA,Expected receipt from Lisbon Ceramics SA
+L000018,2026-11-27,EUR,1945.05,DR,INV-2026-00159,Lindqvist Pharma AB,Expected receipt from Lindqvist Pharma AB
+L000103,2026-11-25,EUR,49008.83,DR,PO450000245,Pune Auto Components,Expected receipt from Pune Auto Components
+L000302,2026-11-27,EUR,15717.95,CR,E2EBH376449,Chennai Textiles Ltd,Payment to Chennai Textiles Ltd
+L000249,2026-11-25,EUR,1638.17,DR,E2E5G498O394,Costa Vinhos Lda,Expected receipt from Costa Vinhos Lda
+L000108,2026-11-26,EUR,467519.79,CR,PAY-2026-00249,Muller und Sohn GmbH,Payment to Muller und Sohn GmbH
+L000134,2026-11-24,EUR,1245200.45,CR,E2E28SOCC277,Rossi Trasporti SpA,Payment to Rossi Trasporti SpA
+L000208,2026-11-25,EUR,148137.65,DR,INV-2026-00349,Iberia Foods SL,Expected receipt from Iberia Foods SL
+L000156,2026-11-25,EUR,790955.91,CR,PO450000297,Prague Glassworks,Payment to Prague Glassworks
+L000297,2026-11-25,EUR,143.31,DR,E2E5UH004444,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000171,2026-11-25,EUR,2867.92,DR,INV-2026-00313,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000029,2026-11-27,EUR,9705.14,DR,PO450000170,Van der Berg BV,Expected receipt from Van der Berg BV
+L000006,2026-11-25,EUR,605453.38,DR,INV-2026-00147,Van der Berg BV,Expected receipt from Van der Berg BV
+L000150,2026-11-27,EUR,4185.90,DR,INV-2026-00291,Prague Glassworks,Expected receipt from Prague Glassworks
+L000247,2026-11-27,EUR,180.05,DR,PO450000392,Krakow Software,Expected receipt from Krakow Software
+L000045,2026-11-26,EUR,130.13,CR,PO450000186,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000095,2026-11-23,EUR,900791.23,DR,PO450000237,Oceanic Freight Ltd,Expected receipt from Oceanic Freight Ltd
+L000146,2026-11-26,EUR,61.06,DR,BLK289W3/2,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000253,2026-11-27,EUR,146265.80,DR,PO450000398,Jaipur Gems Exports,Expected receipt from Jaipur Gems Exports
+L000019,2026-11-23,EUR,43477.87,DR,INV-2026-00160,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000163,2026-11-25,EUR,11957.81,CR,PO450000304,Brussels Chocolate NV,Payment to Brussels Chocolate NV
+L000286,2026-11-26,EUR,12148.35,DR,PO450000431,Krakow Software,Expected receipt from Krakow Software
+L000255,2026-11-23,EUR,1600.00,DR,INV-2026-00400,Van der Berg BV,Expected receipt from Van der Berg BV
+L000244,2026-11-26,EUR,5270.79,CR,PO450000389,Chennai Textiles Ltd,Payment to Chennai Textiles Ltd
+L000119,2026-11-25,EUR,116.18,CR,PAY-2026-00260,Van der Berg BV,Payment to Van der Berg BV
+L000248,2026-11-25,EUR,3818.77,DR,E2E2G3AGQ393,Danube Agro Kft,Expected receipt from Danube Agro Kft
+L000195,2026-11-24,EUR,94.74,DR,BLK338W3/1,Athens Olive Co,Expected receipt from Athens Olive Co
+L000084,2026-11-25,EUR,545.37,DR,E2E9EC684226,Oceanic Freight Ltd,Expected receipt from Oceanic Freight Ltd
+L000293,2026-11-23,EUR,330000.00,CR,E2EAJF2AP438,Athens Olive Co,Payment to Athens Olive Co
+L000016,2026-11-26,EUR,130000.00,DR,PO450000157,Dupont Chimie SAS,Expected receipt from Dupont Chimie SAS
+L000240,2026-11-26,EUR,635868.06,CR,E2EEB0N3W383,Van der Berg BV,Payment to Van der Berg BV
+L000088,2026-11-25,EUR,54.16,CR,BLK228W8/4,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000283,2026-11-27,EUR,330.27,CR,E2E809LSU428,Krakow Software,Payment to Krakow Software
+L000104,2026-11-25,EUR,72937.50,DR,PO450000246,Muller und Sohn GmbH,Expected receipt from Muller und Sohn GmbH
+L000268,2026-11-23,EUR,14000.00,CR,PAY-2026-00413,Bratislava Auto as,Payment to Bratislava Auto as
+L000250,2026-11-24,EUR,145.46,DR,E2E4JIST2395,Pune Auto Components,Expected receipt from Pune Auto Components
+L000204,2026-11-26,EUR,39505.60,CR,PO450000345,Pune Auto Components,Payment to Pune Auto Components
+L000073,2026-11-27,EUR,7970.18,DR,PO450000215,Iberia Foods SL,Expected receipt from Iberia Foods SL
+L000027,2026-11-26,EUR,2261.72,CR,E2E1WOEHE168,Acme Supplies SA,Payment to Acme Supplies SA
+L000014,2026-11-27,EUR,770000.00,CR,PO450000155,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000228,2026-11-23,EUR,80159.18,CR,PAY-2026-00369,Danube Agro Kft,Payment to Danube Agro Kft
+L000032,2026-11-23,EUR,100.00,CR,E2E69EXZJ173,Fjord Seafood AS,Payment to Fjord Seafood AS
+L000024,2026-11-25,EUR,193063.55,CR,E2E2CDFTW165,Alpine Textiles GmbH,Payment to Alpine Textiles GmbH
+L000211,2026-11-25,EUR,574.98,DR,PO450000352,Rossi Trasporti SpA,Expected receipt from Rossi Trasporti SpA
+L000112,2026-11-23,EUR,17544.62,DR,E2EEP0XAA253,Ljubljana Tools doo,Expected receipt from Ljubljana Tools doo
+L000243,2026-11-27,EUR,1379.65,DR,PO450000388,Sofia Pharma AD,Expected receipt from Sofia Pharma AD
+L000058,2026-11-23,EUR,8610.78,DR,PO450000199,Athens Olive Co,Expected receipt from Athens Olive Co
+L000254,2026-11-25,EUR,1329569.48,CR,PO450000399,Alpine Textiles GmbH,Payment to Alpine Textiles GmbH
+L000129,2026-11-26,EUR,357899.60,CR,PO450000272,Bratislava Auto as,Payment to Bratislava Auto as
+L000069,2026-11-25,EUR,1920000.00,CR,E2E858TIW211,Kowalski Logistics,Payment to Kowalski Logistics
+L000294,2026-11-27,EUR,205272.84,CR,PAY-2026-00439,Bucharest Grain SA,Payment to Bucharest Grain SA
+L000013,2026-11-25,EUR,320834.56,CR,E2E39YGPX154,Iberia Foods SL,Payment to Iberia Foods SL
+L000223,2026-11-26,EUR,707371.81,DR,INV-2026-00364,Celtic Dairy Ltd,Expected receipt from Celtic Dairy Ltd
+L000143,2026-11-23,EUR,4400.00,DR,E2E4POX2N286,Schneider Elektro AG,Expected receipt from Schneider Elektro AG
+L000308,2026-11-24,EUR,300.00,CR,PO450000455,Brussels Chocolate NV,Payment to Brussels Chocolate NV
+L000131,2026-11-23,EUR,121.18,DR,INV-2026-00274,Dupont Chimie SAS,Expected receipt from Dupont Chimie SAS
+L000271,2026-11-27,EUR,404.07,DR,INV-2026-00416,Hansen Shipping A/S,Expected receipt from Hansen Shipping A/S
+L000229,2026-11-25,EUR,247.84,CR,E2EFXEP7Z371,Jaipur Gems Exports,Payment to Jaipur Gems Exports
+L000307,2026-11-26,EUR,11972.71,CR,E2E85DD51454,Prague Glassworks,Payment to Prague Glassworks
+L000039,2026-11-24,EUR,40000.00,DR,PO450000180,Zagreb Marine dd,Expected receipt from Zagreb Marine dd
+L000062,2026-11-25,EUR,130000.00,DR,INV-2026-00203,Bucharest Grain SA,Expected receipt from Bucharest Grain SA
+L000042,2026-11-25,EUR,35103.95,CR,PO450000183,Sofia Pharma AD,Payment to Sofia Pharma AD
+L000238,2026-11-24,EUR,176527.26,DR,E2E2ZW4B1381,Alpine Textiles GmbH,Expected receipt from Alpine Textiles GmbH
+L000008,2026-11-23,EUR,9000.77,CR,PAY-2026-00149,Rossi Trasporti SpA,Payment to Rossi Trasporti SpA
+L000170,2026-11-25,EUR,35192.91,CR,PAY-2026-00312,Vienna Office Supply,Payment to Vienna Office Supply
+L000296,2026-11-23,EUR,364262.65,DR,PAY-2026-00441,Sofia Pharma AD,Expected receipt from Sofia Pharma AD
+L000021,2026-11-26,EUR,36000.00,DR,PO450000161,Chennai Textiles Ltd,Expected receipt from Chennai Textiles Ltd
+L000257,2026-11-25,EUR,10177.06,CR,PO450000402,Helvetia Instruments AG,Payment to Helvetia Instruments AG
+L000300,2026-11-27,EUR,70000.00,DR,E2E19FZDW447,Fjord Seafood AS,Expected receipt from Fjord Seafood AS
+L000175,2026-11-25,EUR,26637.83,DR,E2E2S6PUA317,Van der Berg BV,Expected receipt from Van der Berg BV
+L000147,2026-11-26,EUR,5010.00,DR,BLK289W3/3,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000186,2026-11-25,EUR,4752.49,DR,BLK329W2/3,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000166,2026-11-23,EUR,86399.20,CR,PO450000307,Fjord Seafood AS,Payment to Fjord Seafood AS
+L000003,2026-11-12,EUR,7418.68,DR,INV-2026-00144,Budapest Print Kft,Expected receipt from Budapest Print Kft
+L000048,2026-11-26,EUR,891516.75,CR,E2E1SYOXA189,Chennai Textiles Ltd,Payment to Chennai Textiles Ltd
+L000145,2026-11-26,EUR,180010.00,DR,BLK289W3/1,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000076,2026-11-25,EUR,1661532.10,CR,PO450000218,Alpine Textiles GmbH,Payment to Alpine Textiles GmbH
+L000113,2026-11-26,EUR,100.00,DR,E2E9GSF6F254,Vilnius Metals UAB,Expected receipt from Vilnius Metals UAB
+L000236,2026-11-24,EUR,1800.47,CR,E2E5EHI52380,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000050,2026-11-25,EUR,588329.15,DR,E2E8XYHMK191,Danube Agro Kft,Expected receipt from Danube Agro Kft
+L000068,2026-11-24,EUR,72895.14,CR,PO450000210,Kowalski Logistics,Payment to Kowalski Logistics
+L000051,2026-11-26,EUR,18226.98,DR,E2E6IFTGE192,Rossi Trasporti SpA,Expected receipt from Rossi Trasporti SpA
+L000037,2026-11-27,EUR,46743.33,CR,E2EY6279178,Pune Auto Components,Payment to Pune Auto Components
+L000049,2026-11-27,EUR,149.67,DR,INV-2026-00190,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000034,2026-11-25,EUR,30000.00,DR,INV-2026-00175,Prague Glassworks,Expected receipt from Prague Glassworks
+L000116,2026-11-27,EUR,263116.31,DR,INV-2026-00257,Bianchi Moda Srl,Expected receipt from Bianchi Moda Srl
+L000083,2026-11-24,EUR,1082.16,DR,INV-2026-00225,Acme Supplies SA,Expected receipt from Acme Supplies SA
+L000185,2026-11-25,EUR,1843.33,DR,BLK329W2/2,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000215,2026-11-26,EUR,29867.27,CR,PO450000356,Dupont Chimie SAS,Payment to Dupont Chimie SAS
+L000295,2026-11-27,EUR,5300.00,CR,PO450000440,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000209,2026-11-25,EUR,191.58,CR,PAY-2026-00350,Baltic Steel OU,Payment to Baltic Steel OU
+L000275,2026-11-23,EUR,323863.20,DR,INV-2026-00420,Riga Wood SIA,Expected receipt from Riga Wood SIA
+L000159,2026-11-23,EUR,4363.35,CR,E2E8ODNDL300,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000242,2026-11-27,EUR,247393.54,DR,INV-2026-00387,Atlas Engineering NV,Expected receipt from Atlas Engineering NV
+L000070,2026-11-27,EUR,7259.49,DR,INV-2026-00212,Pune Auto Components,Expected receipt from Pune Auto Components
+L000207,2026-11-26,EUR,174570.92,CR,E2E4SGCMG348,Zagreb Marine dd,Payment to Zagreb Marine dd
+L000085,2026-11-25,EUR,982.24,CR,BLK228W8/1,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000262,2026-11-23,EUR,200.00,DR,PO450000407,Sofia Pharma AD,Expected receipt from Sofia Pharma AD
+L000235,2026-11-26,EUR,2674.52,CR,PO450000379,Van der Berg BV,Payment to Van der Berg BV
+L000226,2026-11-26,EUR,400.00,DR,INV-2026-00367,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000224,2026-11-23,EUR,30490.04,CR,PAY-2026-00365,Athens Olive Co,Payment to Athens Olive Co
+L000287,2026-11-25,EUR,2666.15,CR,E2EFNMM5K432,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000065,2026-11-27,EUR,250000.00,DR,INV-2026-00207,Vilnius Metals UAB,Expected receipt from Vilnius Metals UAB
+L000167,2026-11-25,EUR,647917.90,DR,INV-2026-00308,Budapest Print Kft,Expected receipt from Budapest Print Kft
+L000153,2026-11-27,EUR,7900.00,DR,PO450000294,Rossi Trasporti SpA,Expected receipt from Rossi Trasporti SpA
+L000043,2026-11-24,EUR,19753.34,DR,INV-2026-00184,Fjord Seafood AS,Expected receipt from Fjord Seafood AS
+L000259,2026-11-25,EUR,18149.89,DR,E2E1PC0BB404,Fjord Seafood AS,Expected receipt from Fjord Seafood AS
+L000075,2026-11-26,EUR,555955.12,CR,PAY-2026-00217,Zagreb Marine dd,Payment to Zagreb Marine dd
+L000072,2026-11-20,EUR,100000.00,DR,PO450000214,Dupont Chimie SAS,Expected receipt from Dupont Chimie SAS
+L000280,2026-11-24,EUR,273340.29,DR,E2E6S3GB0425,Alpine Textiles GmbH,Expected receipt from Alpine Textiles GmbH
+L000099,2026-11-27,EUR,633178.32,DR,INV-2026-00241,Rajasthan Handicrafts,Expected receipt from Rajasthan Handicrafts
+L000114,2026-11-24,EUR,160.96,CR,E2E3B8V2Z255,Pune Auto Components,Payment to Pune Auto Components
+L000190,2026-11-23,EUR,6049.39,DR,E2EFXGMMI332,Rajasthan Handicrafts,Expected receipt from Rajasthan Handicrafts
+L000230,2026-11-24,EUR,8900.00,DR,PO450000372,Prague Glassworks,Expected receipt from Prague Glassworks
+L000115,2026-11-27,EUR,550000.00,CR,PO450000256,Alpine Textiles GmbH,Payment to Alpine Textiles GmbH
+L000289,2026-11-27,EUR,5110.78,DR,INV-2026-00434,Prague Glassworks,Expected receipt from Prague Glassworks
+L000035,2026-11-25,EUR,300.00,CR,E2EBX9J4Z176,Atlas Engineering NV,Payment to Atlas Engineering NV
+L000256,2026-11-25,EUR,200.00,DR,PO450000401,Athens Olive Co,Expected receipt from Athens Olive Co
+L000081,2026-11-25,EUR,14295.32,CR,E2E50XQ6C223,Athens Olive Co,Payment to Athens Olive Co
+L000222,2026-11-24,EUR,2749.13,DR,E2EEV6C5B363,Van der Berg BV,Expected receipt from Van der Berg BV
+L000056,2026-11-26,EUR,161993.27,CR,E2E11ZABT197,Helvetia Instruments AG,Payment to Helvetia Instruments AG
+L000221,2026-11-24,EUR,51909.02,DR,PO450000362,Costa Vinhos Lda,Expected receipt from Costa Vinhos Lda
+L000176,2026-11-25,EUR,2389.84,DR,INV-2026-00319,Helvetia Instruments AG,Expected receipt from Helvetia Instruments AG
+L000061,2026-11-27,EUR,568.08,CR,BLK202W1/2,Hansen Shipping A/S,Payment to Hansen Shipping A/S
+L000028,2026-11-26,EUR,69040.71,DR,E2E5Z9LZ2169,Bucharest Grain SA,Expected receipt from Bucharest Grain SA
+L000057,2026-11-26,EUR,7154.21,CR,PO450000198,Dupont Chimie SAS,Payment to Dupont Chimie SAS
+L000096,2026-11-26,EUR,3656.71,DR,PO450000238,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000191,2026-11-27,EUR,922.32,DR,PO450000333,Prague Glassworks,Expected receipt from Prague Glassworks
+L000102,2026-11-25,EUR,41000.00,DR,E2E35FQI5244,Ljubljana Tools doo,Expected receipt from Ljubljana Tools doo
+L000090,2026-11-27,EUR,600.00,DR,E2E3D5BRD230,Krakow Software,Expected receipt from Krakow Software
+L000298,2026-11-23,EUR,1021657.61,DR,PO450000445,Acme Supplies SA,Expected receipt from Acme Supplies SA
+L000124,2026-11-16,EUR,5516.73,DR,PO450000267,Jaipur Gems Exports,Expected receipt from Jaipur Gems Exports
+L000198,2026-11-23,EUR,558.59,DR,PO450000339,Alpine Textiles GmbH,Expected receipt from Alpine Textiles GmbH
+L000234,2026-11-25,EUR,53986.37,DR,INV-2026-00378,Vienna Office Supply,Expected receipt from Vienna Office Supply
+L000046,2026-11-26,EUR,700.00,CR,PO450000187,Bucharest Grain SA,Payment to Bucharest Grain SA
+L000189,2026-11-23,EUR,6049.39,DR,E2EFXGMMI332,Rajasthan Handicrafts,Expected receipt from Rajasthan Handicrafts
+L000193,2026-11-24,EUR,37412.66,DR,INV-2026-00335,Rossi Trasporti SpA,Expected receipt from Rossi Trasporti SpA
+L000269,2026-11-26,EUR,7011.09,DR,INV-2026-00414,Lindqvist Pharma AB,Expected receipt from Lindqvist Pharma AB
+L000306,2026-11-25,EUR,2549.29,DR,E2EF825AV453,Dupont Chimie SAS,Expected receipt from Dupont Chimie SAS
+L000063,2026-11-25,EUR,173689.17,DR,INV-2026-00204,Helvetia Instruments AG,Expected receipt from Helvetia Instruments AG
+L000105,2026-11-24,EUR,49994.40,CR,PAY-2026-00247,Schneider Elektro AG,Payment to Schneider Elektro AG
+L000055,2026-11-27,EUR,463.29,DR,PO450000196,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000203,2026-11-23,EUR,62000.00,DR,E2E1YV42C344,Lindqvist Pharma AB,Expected receipt from Lindqvist Pharma AB
+L000144,2026-11-25,EUR,86665.99,CR,E2EEHIJXY287,Budapest Print Kft,Payment to Budapest Print Kft
+L000054,2026-11-27,EUR,14000.00,DR,INV-2026-00195,Budapest Print Kft,Expected receipt from Budapest Print Kft
+L000210,2026-11-27,EUR,1189.77,CR,PO450000351,Danube Agro Kft,Payment to Danube Agro Kft
+L000101,2026-11-25,EUR,41000.00,DR,INV-2026-00243,Ljubljana Tools doo,Expected receipt from Ljubljana Tools doo
+L000100,2026-11-24,EUR,9804.89,CR,PO450000242,Alpine Textiles GmbH,Payment to Alpine Textiles GmbH
+L000205,2026-11-27,EUR,19215.80,CR,PO450000346,Brussels Chocolate NV,Payment to Brussels Chocolate NV
+L000025,2026-11-24,EUR,130000.00,CR,PAY-2026-00166,Vilnius Metals UAB,Payment to Vilnius Metals UAB
+L000225,2026-11-25,EUR,13000.00,DR,E2EDPI89366,Prague Glassworks,Expected receipt from Prague Glassworks
+L000227,2026-11-26,EUR,510000.00,DR,INV-2026-00368,Iberia Foods SL,Expected receipt from Iberia Foods SL
+L000303,2026-11-24,EUR,245340.42,DR,PO450000450,Nordic Timber AB,Expected receipt from Nordic Timber AB
+L000110,2026-11-25,EUR,700.00,DR,PO450000251,Acme Supplies SA,Expected receipt from Acme Supplies SA
+L000265,2026-11-26,EUR,217.65,DR,INV-2026-00410,Bucharest Grain SA,Expected receipt from Bucharest Grain SA
+L000261,2026-11-26,EUR,180.14,DR,E2E33ZCFS406,Fjord Seafood AS,Expected receipt from Fjord Seafood AS
+L000087,2026-11-25,EUR,373699.05,CR,BLK228W8/3,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000139,2026-11-27,EUR,1517.98,DR,PO450000282,Athens Olive Co,Expected receipt from Athens Olive Co
+L000245,2026-11-26,EUR,70871.35,DR,INV-2026-00390,Celtic Dairy Ltd,Expected receipt from Celtic Dairy Ltd
+L000126,2026-11-26,EUR,765677.64,DR,E2E99Q5NC269,Bucharest Grain SA,Expected receipt from Bucharest Grain SA
+L000213,2026-11-26,EUR,1364.39,CR,E2EBBVA2A354,Schneider Elektro AG,Payment to Schneider Elektro AG
+L000017,2026-11-25,EUR,221.34,CR,E2E339R4L158,Jaipur Gems Exports,Payment to Jaipur Gems Exports
+L000219,2026-11-23,EUR,841.18,DR,E2E29EBGK360,Alpine Textiles GmbH,Expected receipt from Alpine Textiles GmbH
+L000012,2026-11-25,EUR,977.11,CR,PAY-2026-00153,Athens Olive Co,Payment to Athens Olive Co
+L000241,2026-11-27,EUR,4884.41,DR,INV-2026-00384,Jaipur Gems Exports,Expected receipt from Jaipur Gems Exports
+L000130,2026-11-23,EUR,1550000.00,DR,INV-2026-00273,Atlas Engineering NV,Expected receipt from Atlas Engineering NV
+L000106,2026-11-23,EUR,1621433.84,DR,E2EAS24TQ248,Brussels Chocolate NV,Expected receipt from Brussels Chocolate NV
+L000288,2026-11-24,EUR,1551349.50,CR,E2E3BUAU2433,Baltic Steel OU,Payment to Baltic Steel OU
+L000237,2026-11-24,EUR,1800.47,CR,E2E5EHI52380,Lisbon Ceramics SA,Payment to Lisbon Ceramics SA
+L000155,2026-11-23,EUR,7590.27,DR,INV-2026-00296,Sofia Pharma AD,Expected receipt from Sofia Pharma AD
+L000117,2026-11-24,EUR,2000.00,DR,INV-2026-00258,Lisbon Ceramics SA,Expected receipt from Lisbon Ceramics SA
+L000290,2026-11-24,EUR,5617.68,DR,INV-2026-00435,Vilnius Metals UAB,Expected receipt from Vilnius Metals UAB
+L000118,2026-11-26,EUR,69318.18,CR,PAY-2026-00259,Chennai Textiles Ltd,Payment to Chennai Textiles Ltd
+L000182,2026-11-26,EUR,432457.42,CR,PO450000327,Krakow Software,Payment to Krakow Software
+L000151,2026-11-23,EUR,169704.90,DR,E2EB6X3EY292,Tallinn Data OU,Expected receipt from Tallinn Data OU
+L000009,2026-11-23,EUR,9000.77,CR,PO450000150,Rossi Trasporti SpA,Payment to Rossi Trasporti SpA
+L000135,2026-11-26,EUR,1667.23,DR,PO450000278,Baltic Steel OU,Expected receipt from Baltic Steel OU
+L000053,2026-11-24,EUR,306.29,DR,E2EZ1W2K194,Bucharest Grain SA,Expected receipt from Bucharest Grain SA
+L000033,2026-11-25,EUR,30000.00,DR,INV-2026-00174,Prague Glassworks,Expected receipt from Prague Glassworks
+L000071,2026-11-23,EUR,4900.00,DR,E2EEVDHZI213,Prague Glassworks,Expected receipt from Prague Glassworks
+L000199,2026-11-25,EUR,5100.00,DR,PO450000340,Vienna Office Supply,Expected receipt from Vienna Office Supply
+L000278,2026-11-25,EUR,456.13,DR,PO450000423,Atlas Engineering NV,Expected receipt from Atlas Engineering NV
+L000178,2026-11-25,EUR,292577.39,DR,INV-2026-00321,Bratislava Auto as,Expected receipt from Bratislava Auto as
+L000279,2026-11-23,EUR,128.82,DR,E2E7QW9U5424,Celtic Dairy Ltd,Expected receipt from Celtic Dairy Ltd

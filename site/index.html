@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nostro Recon</title>
+  <meta name="description" content="Reconcile a correspondent bank statement (camt.053 or MT940) against your ledger. Every difference explained, owned and proven. Runs in your browser.">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect x="2" y="6" width="12" height="20" rx="2" fill="var(--series-1)"/><rect x="18" y="6" width="12" height="20" rx="2" fill="var(--series-2)"/><path d="M8 13h16M8 19h16" stroke="var(--bg)" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <div>
+        <h1>Nostro Recon</h1>
+        <p class="sub">Correspondent statement vs. internal ledger: every difference explained, owned and proven</p>
+      </div>
+    </div>
+    <nav class="top-links">
+      <a href="https://github.com/n3h4a/nostro-recon">Source</a>
+      <button id="theme" class="ghost" type="button" aria-label="Switch light or dark theme">Theme</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel input" aria-label="Choose what to reconcile">
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="sample">Sample day</button>
+      <button role="tab" aria-selected="false" data-tab="upload">Your files</button>
+    </div>
+    <div class="tab-body" data-body="sample">
+      <p class="hint">A generated day on a nostro account, with realistic problems planted in it: charges deducted by the correspondent, references mangled by intermediaries, bulk settlements, duplicates, unbooked fees, items still in transit.</p>
+      <div class="controls">
+        <label>Seed <input id="seed" type="number" value="42" min="1" max="999999"></label>
+        <label>Size
+          <select id="cases">
+            <option value="300">300 payments</option>
+            <option value="1000">1,000 payments</option>
+            <option value="5000">5,000 payments</option>
+          </select>
+        </label>
+        <label>Currency
+          <select id="ccy"><option>EUR</option><option>USD</option><option>GBP</option><option>JPY</option></select>
+        </label>
+        <label>Statement as
+          <select id="fmt"><option value="camt053">camt.053 (ISO 20022)</option><option value="mt940">MT940 (SWIFT)</option></select>
+        </label>
+        <button id="run-sample" class="primary" type="button">Reconcile</button>
+        <button id="new-seed" class="ghost" type="button">Another day</button>
+      </div>
+      <p class="files" id="sample-files"></p>
+    </div>
+    <div class="tab-body" data-body="upload" hidden>
+      <p class="hint">Files are read in this tab and never uploaded. The statement may be camt.053 XML or MT940; the ledger is a CSV with columns <code>id, value_date, currency, amount, side</code> and optionally <code>reference, counterparty, narrative</code>.</p>
+      <div class="controls">
+        <label class="file">Statement <input id="st-file" type="file" accept=".xml,.txt,.sta,.940,.mt940"></label>
+        <label class="file">Ledger CSV <input id="led-file" type="file" accept=".csv,.txt"></label>
+        <button id="run-upload" class="primary" type="button" disabled>Reconcile</button>
+      </div>
+    </div>
+    <details class="settings">
+      <summary>Matching tolerances</summary>
+      <div class="controls">
+        <label>Value-date window <span class="unit">business days</span><input id="win" type="number" value="2" min="0" max="10"></label>
+        <label>Charge tolerance <span class="unit">largest fee deducted</span><input id="tol" type="text" value="50.00" inputmode="decimal"></label>
+        <label>Escalate after <span class="unit">business days</span><input id="aged" type="number" value="5" min="0" max="60"></label>
+      </div>
+    </details>
+  </section>
+
+  <p id="error" class="error" role="alert" hidden></p>
+
+  <div id="out" hidden>
+    <section class="statement-line" id="st-line"></section>
+
+    <section class="kpis" aria-label="Summary">
+      <div class="kpi"><span class="k-label">Matched automatically</span><span class="k-value" id="k-rate"></span><span class="k-note" id="k-rate-note"></span></div>
+      <div class="kpi"><span class="k-label">Open breaks</span><span class="k-value" id="k-breaks"></span><span class="k-note" id="k-sev"></span></div>
+      <div class="kpi"><span class="k-label">Unexplained difference</span><span class="k-value" id="k-unexpl"></span><span class="k-note" id="k-diff"></span></div>
+      <div class="kpi"><span class="k-label">High-severity value</span><span class="k-value" id="k-high"></span><span class="k-note" id="k-aged"></span></div>
+    </section>
+
+    <section class="panel">
+      <h2>Proof</h2>
+      <p class="hint">Two controls a reconciler signs off on before the day is closed.</p>
+      <div class="proofs" id="proofs"></div>
+      <h3>From ledger to statement</h3>
+      <p class="hint">The ledger's movement, plus each kind of open break, lands exactly on the statement's movement. If a break were missing or wrong, the last bar would not meet the line.</p>
+      <div id="bridge" class="chart"></div>
+    </section>
+
+    <div class="grid2">
+      <section class="panel">
+        <h2>Open breaks by age</h2>
+        <p class="hint">Count of breaks by type and business days since value date. Older is redder.</p>
+        <div id="aging"></div>
+      </section>
+      <section class="panel">
+        <h2>How entries were matched</h2>
+        <p class="hint">Each pass only sees what the earlier, stricter passes left.</p>
+        <div id="rules" class="chart"></div>
+      </section>
+    </div>
+
+    <section class="panel">
+      <div class="table-head">
+        <h2>Open breaks <span class="count" id="b-count"></span></h2>
+        <div class="filters">
+          <select id="f-sev" aria-label="Severity"><option value="">All severities</option><option>HIGH</option><option>MEDIUM</option><option>LOW</option></select>
+          <select id="f-type" aria-label="Break type"><option value="">All types</option></select>
+          <input id="f-q" type="search" placeholder="Search reference, party, id" aria-label="Search breaks">
+          <button id="csv" class="ghost" type="button">Export CSV</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="breaks">
+          <thead><tr><th>Break</th><th>Severity</th><th>Type</th><th class="num">Amount</th><th>Value date</th><th class="num">Age</th><th>Owner</th></tr></thead>
+          <tbody id="b-body"></tbody>
+        </table>
+      </div>
+      <p class="hint">Select a row for the reason, the action and the entries involved.</p>
+    </section>
+
+    <section class="panel">
+      <div class="table-head">
+        <h2>Matches <span class="count" id="m-count"></span></h2>
+        <div class="filters">
+          <select id="f-rule" aria-label="Rule"><option value="">All rules</option></select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="matches">
+          <thead><tr><th>Match</th><th>Rule</th><th class="num">Confidence</th><th>Statement</th><th>Ledger</th><th class="num">Difference</th><th>Why</th></tr></thead>
+          <tbody id="m-body"></tbody>
+        </table>
+      </div>
+      <button id="m-more" class="ghost" type="button" hidden>Show more</button>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <p>Runs entirely in your browser: the Java engine, compiled to JavaScript with TeaVM and checked byte for byte against the JVM build. Nothing is uploaded.</p>
+    <p>An independent project by <a href="https://github.com/n3h4a">Neha Karamchandani</a>. Not affiliated with or endorsed by any bank. All sample data is generated.</p>
+  </footer>
+</main>
+
+<script src="recon.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
