@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+  <BkToCstmrStmt>
+    <GrpHdr>
+      <MsgId>STMT-20261204-001</MsgId>
+      <CreDtTm>2026-12-04T23:15:00</CreDtTm>
+    </GrpHdr>
+    <Stmt>
+      <Id>EUR-NOSTRO-20261204</Id>
+      <CreDtTm>2026-12-04T23:15:00</CreDtTm>
+      <Acct>
+        <Id><IBAN>DE89370400440532013000</IBAN></Id>
+        <Ccy>EUR</Ccy>
+      </Acct>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="EUR">1000000.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-12-03</Dt></Dt>
+      </Bal>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="EUR">1012474.50</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-12-04</Dt></Dt>
+      </Bal>
+      <!-- incoming customer payment -->
+      <Ntry>
+        <Amt Ccy="EUR">15000.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-12-04</Dt></BookgDt>
+        <ValDt><Dt>2026-12-04</Dt></ValDt>
+        <AcctSvcrRef>CB2612040001</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls><TxDtls>
+          <Refs><EndToEndId>INV-2026-0042</EndToEndId></Refs>
+          <RltdPties><Dbtr><Nm>Muller &amp; Sohn GmbH</Nm></Dbtr></RltdPties>
+          <RmtInf><Ustrd>Invoice 2026-0042</Ustrd></RmtInf>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <!-- outgoing payment -->
+      <Ntry>
+        <Amt Ccy="EUR">2500.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-12-04</Dt></BookgDt>
+        <ValDt><Dt>2026-12-04</Dt></ValDt>
+        <AcctSvcrRef>CB2612040002</AcctSvcrRef>
+        <NtryDtls><TxDtls>
+          <Refs><EndToEndId>PAY-778812</EndToEndId></Refs>
+          <RltdPties><Cdtr><Nm>Acme Supplies SA</Nm></Cdtr></RltdPties>
+        </TxDtls></NtryDtls>
+      </Ntry>
+      <!-- bank charges -->
+      <Ntry>
+        <Amt Ccy="EUR">25.50</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts><Cd>BOOK</Cd></Sts>
+        <BookgDt><Dt>2026-12-04</Dt></BookgDt>
+        <ValDt><Dt>2026-12-04</Dt></ValDt>
+        <AcctSvcrRef>CB2612040003</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>ACMT</Cd><Fmly><Cd>MDOP</Cd><SubFmlyCd>CHRG</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <AddtlNtryInf>Account maintenance charges November</AddtlNtryInf>
+      </Ntry>
+      <!-- pending: must be ignored -->
+      <Ntry>
+        <Amt Ccy="EUR">999.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts><Cd>PDNG</Cd></Sts>
+        <ValDt><Dt>2026-12-05</Dt></ValDt>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>
